@@ -85,12 +85,17 @@ AI Agent를 활용해 제품 개발 프로세스와 프론트엔드 개발 생�
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 </p>
 
-### Tools & Workflow
+### AI
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/Codex-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
+</p>
+
+### Tools & Workflow
+
+<p>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
 </p>
