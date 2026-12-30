@@ -10,6 +10,7 @@
 <br />
 
 [Portfolio](https://hthstudy.github.io/me/) ·
+[Product Hub](https://hthstudy.github.io/product-hub/) ·
 [GitHub](https://github.com/HTHstudy) ·
 [Tech Blog](https://velog.io/@kingth/posts) ·
 [LinkedIn](https://www.linkedin.com/in/taehyun-ha-662bb2231?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
@@ -30,6 +31,7 @@
 최근에는 레거시 프론트엔드 코드베이스를 개선하고,
 AI Agent를 활용해 제품 개발 프로세스와 프론트엔드 개발 생산성을 높이는
 **AI-Driven Product Engineering**에 관심을 두고 있습니다.
+그 고민을 담아, 기획이 바뀌면 코드가 따라오게 하는 협업 도구 [Product Hub](https://hthstudy.github.io/product-hub/)를 만들고 있습니다.
 
 ---
 
@@ -76,11 +78,19 @@ AI Agent를 활용해 제품 개발 프로세스와 프론트엔드 개발 생�
   <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white" />
 </p>
 
+### Backend
+
+<p>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+</p>
+
 ### Tools & Workflow
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/Codex-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
 </p>
@@ -88,6 +98,26 @@ AI Agent를 활용해 제품 개발 프로세스와 프론트엔드 개발 생�
 ---
 
 ## Featured Work
+
+### Product Hub
+
+<a href="https://hthstudy.github.io/product-hub/">
+  <img src="https://hthstudy.github.io/product-hub/assets/og.png" alt="Product Hub: 기획이 바뀌면, 코드가 따라옵니다" width="640" />
+</a>
+
+AI로 산출물이 쏟아지면서, 그것을 마지막에 합치는 FE 개발이 병목이 되었습니다.
+Product Hub는 기획자, BE, FE의 산출물을 하나의 명세로 잇고,
+명세가 바뀌면 담당자의 Claude Code가 바뀐 만큼 코드에 반영하게 하는 협업 도구입니다.
+
+* 시스템 설계, 프론트엔드, 백엔드 개발
+* Claude Code가 명세를 읽고 변경을 제안하는 MCP 도구 44개
+* 기획자와 FE가 함께 쓰는 웹 템플릿과, AI가 규칙을 벗어나지 않게 하는 하네스
+
+[View Product](https://hthstudy.github.io/product-hub/) ·
+[웹 템플릿과 하네스](https://hthstudy.github.io/product-hub/template.html) ·
+[설계 판단](https://hthstudy.github.io/product-hub/decisions.html)
+
+---
 
 ### Why-Driven Development
 
